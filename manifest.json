@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "מהקלאסי לשיר: מדריך כתיבה",
+  "short_name": "מהקלאסי לשיר",
+  "description": "מדריך עבודה וכלי עזר לכתיבת שירים: שיטות החשיבה הקלאסיות בתרגום לשיר של היום.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e0e0f",
+  "theme_color": "#0e0e0f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
